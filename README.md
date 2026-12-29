@@ -52,3 +52,26 @@ Prints hit rate and faithfulness per `k`. Put the numbers in your resume bullet.
 
 ## Ideas to extend
 Re-ranking, hybrid (keyword + vector) search, DSA problem-link ingestion, spaced-repetition scheduling, Docker + CI, deploy on Render + Atlas.
+---
+
+## 📸 Project Screenshots
+
+### Dashboard
+<img width="1895" height="902" alt="image" src="https://github.com/user-attachments/assets/6b5c4a05-c4bd-4c23-881a-3a2c7386af85" />
+
+
+### AI Chat with RAG
+<img width="1892" height="902" alt="image" src="https://github.com/user-attachments/assets/be77aca7-188e-48a2-a221-d526ddcfb0bc" />
+
+
+### Document Library
+<img width="1905" height="907" alt="image" src="https://github.com/user-attachments/assets/70de76ff-c96d-4241-94d5-747a337c0403" />
+
+
+### AI Quiz
+<img width="1891" height="910" alt="image" src="https://github.com/user-attachments/assets/0361e997-f757-46e1-b93a-5cc56bf85f7d" />
+
+
+### Learning Progress
+<img width="1912" height="907" alt="image" src="https://github.com/user-attachments/assets/9f243645-16b4-44cf-ba82-5df79be3a460" />
+
