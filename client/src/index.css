@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #edf0f5;
+  --color-sheet: #fbfcfe;
+  --color-ink: #16213a;
+  --color-slate: #5b6783;
+  --color-line: #d3d9e5;
+  --color-mark: #ffd84d;
+  --color-good: #1f7a5c;
+  --color-bad: #b3382c;
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, serif;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+/* The one memorable element: citations look like highlighter on a page. */
+.cite {
+  background: linear-gradient(transparent 20%, var(--color-mark) 20%, var(--color-mark) 88%, transparent 88%);
+  padding: 0 0.3em;
+  font-size: 0.8em;
+  font-weight: 600;
+  cursor: pointer;
+  border: 0;
+  color: var(--color-ink);
+}
+
+.answer { font-family: var(--font-serif); line-height: 1.7; font-size: 1.05rem; }
+.answer p { margin: 0 0 0.8em; max-width: 68ch; }
+.answer ul, .answer ol { margin: 0 0 0.8em 1.4em; list-style: revert; }
+.answer pre { background: var(--color-ink); color: #eef; padding: 0.8em 1em; overflow-x: auto; font-size: 0.85rem; margin: 0 0 0.8em; }
+.answer code { font-size: 0.9em; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

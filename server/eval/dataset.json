@@ -1,0 +1,5 @@
+[
+  { "question": "What does the A in ACID stand for and what does it guarantee?", "expected": ["atomicity", "all or nothing"] },
+  { "question": "Which normal form removes transitive dependencies?", "expected": ["third normal form", "3nf"] },
+  { "question": "What is the time complexity of Dijkstra's algorithm with a binary heap?", "expected": ["o((v+e) log v)", "o(e log v)", "elog v"] }
+]
